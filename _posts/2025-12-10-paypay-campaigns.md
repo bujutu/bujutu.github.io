@@ -1,7 +1,7 @@
 ---
 title: "PayPay × 自治体キャンペーン（自動更新）"
 layout: post
-last_modified_at: 2026-11-27 18:39:17
+last_modified_at: 2026-11-28 17:18:54
 description: "PayPayと自治体のポイント還元キャンペーン一覧（自動更新）。"
 tags: [paypay, 自治体, キャンペーン, 自動更新]
 ---
@@ -95,15 +95,6 @@ PayPay × 自治体 の還元キャンペーン情報を自動収集し、一覧
 - **期間**: 2026/11/1 〜 11/30
 - **還元率**: 15%
 - **公式ページ**: [リンク](https://paypay.ne.jp/event/osaka-hirakata-city-20261101/)
-
----
-
-## 宮古島市
-
-- **状態**: 開催中
-- **期間**: 2026/10/1 〜 11/28
-- **還元率**: 25%
-- **公式ページ**: [リンク](https://paypay.ne.jp/event/okinawa-miyakojima-city/)
 
 ---
 
