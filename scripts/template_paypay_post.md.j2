@@ -19,12 +19,13 @@ PayPay × 自治体 の還元キャンペーン情報を自動収集し、一覧
 現在取得できるキャンペーンはありません。
 {% else %}
 {% for item in campaigns %}
-## {{ item.name }}
+## {{ item.name }}{% if item.pref %}（{{ item.pref }}）{% endif %}
 
 - **状態**: {{ item.status }}
 - **期間**: {{ item.period }}
 - **還元率**: {{ item.rate }}
-- **公式ページ**: [リンク]({{ item.url }})
+{% if item.limit %}- **付与上限**: {{ item.limit }}
+{% endif %}- **公式ページ**: [リンク]({{ item.url }})
 
 ---
 {% endfor %}
